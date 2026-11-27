@@ -387,7 +387,7 @@ private struct ChatFollowUpChips: View {
                     }
                     .padding(.leading, -5)
                 }
-                .buttonStyle(ChatChipButtonStyle(tint: Color(hex: action.tintHex), isDestructive: action.isDestructive))
+                .buttonStyle(ChatChipButtonStyle(isDestructive: action.isDestructive))
                 .cursor(.pointingHand)
             }
         }

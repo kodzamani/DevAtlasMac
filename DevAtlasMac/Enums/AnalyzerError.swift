@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Analyzer Error
 
 enum AnalyzerError: Error {

@@ -1,5 +1,3 @@
-import Foundation
-
 struct ScanProgress: Sendable {
     var currentPath: String = ""
     var projectsFound: Int = 0

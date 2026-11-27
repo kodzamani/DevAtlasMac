@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Language Analyzer Protocol
 
 protocol LanguageAnalyzer {

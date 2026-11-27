@@ -58,13 +58,11 @@ struct DockerComposeStack: Identifiable, Hashable, Sendable {
 
 enum DockerContainerAction: String, CaseIterable, Sendable {
     case start, stop, restart, remove
-    var title: String { "docker.action.\(rawValue)".localized }
     var arguments: [String] { [self == .remove ? "rm" : rawValue] }
 }
 
 enum DockerStackAction: String, Sendable {
     case up, down, rebuild
-    var title: String { "docker.stack.\(rawValue)".localized }
     var arguments: [String] {
         switch self {
         case .up: ["up", "-d"]

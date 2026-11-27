@@ -1,5 +1,3 @@
-import Foundation
-
 enum NotebookSearchScope: String, CaseIterable {
     case allNotes = "All Notes"
     case currentProject = "Current Project"

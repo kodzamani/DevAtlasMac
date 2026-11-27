@@ -1,5 +1,4 @@
 import Foundation
-import SwiftUI
 
 enum ProjectTimelineGroup: Int, CaseIterable, Identifiable {
     case today = 0
@@ -17,26 +16,6 @@ enum ProjectTimelineGroup: Int, CaseIterable, Identifiable {
         case .thisWeek: return "This Week"
         case .thisMonth: return "This Month"
         case .older: return "Older"
-        }
-    }
-
-    var iconSystemName: String {
-        switch self {
-        case .today: return "flame.fill"
-        case .yesterday: return "calendar.day.timeline.left"
-        case .thisWeek: return "calendar.day.timeline.right"
-        case .thisMonth: return "calendar.badge.clock"
-        case .older: return "archivebox.fill"
-        }
-    }
-
-    var iconColor: Color {
-        switch self {
-        case .today: return .orange
-        case .yesterday: return .blue
-        case .thisWeek: return .purple
-        case .thisMonth: return .green
-        case .older: return .gray
         }
     }
 

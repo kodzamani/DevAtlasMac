@@ -1,5 +1,4 @@
 import Foundation
-import SwiftUI
 import Observation
 
 /// Language and Appearance Manager - manages app language and accent color

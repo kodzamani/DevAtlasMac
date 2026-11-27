@@ -11,7 +11,6 @@ enum DockerComposeParser {
         let key: String
         let value: String
         let range: Range<Int>
-        let indent: Int
     }
     private struct Edit {
         let range: Range<Int>
@@ -232,7 +231,7 @@ enum DockerComposeParser {
             starts.append((index, pair.0, pair.1))
         }
         return starts.enumerated().map { offset, row in
-            Block(key: row.1, value: row.2, range: row.0..<(offset + 1 < starts.count ? starts[offset + 1].0 : range.upperBound), indent: indent)
+            Block(key: row.1, value: row.2, range: row.0..<(offset + 1 < starts.count ? starts[offset + 1].0 : range.upperBound))
         }
     }
     private static func mapping(_ text: String) -> (String, String)? {

@@ -1,7 +1,6 @@
 import SwiftUI
 import Observation
 import AppKit
-import MarkdownUI
 
 @Observable
 final class NotebookViewModel {
@@ -582,6 +581,15 @@ final class NotebookViewModel {
                 .font: NSFont.systemFont(ofSize: 12),
                 .foregroundColor: NSColor.black
             ])
+            do {
+                let data = try attrString.data(
+                    from: NSRange(location: 0, length: attrString.length),
+                    documentAttributes: [.documentType: NSAttributedString.DocumentType.rtf]
+                )
+                try data.write(to: url, options: .atomic)
+            } catch {
+                print("Export Error: \(error)")
+            }
         }
     }
     

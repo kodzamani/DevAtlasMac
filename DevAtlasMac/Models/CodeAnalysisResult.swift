@@ -1,5 +1,3 @@
-import Foundation
-
 struct CodeAnalysisResult {
     let files: [FileLineInfo]
     let totalLines: Int

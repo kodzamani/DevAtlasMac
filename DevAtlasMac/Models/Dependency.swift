@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Dependency Model
 
 /// Represents a single package/dependency

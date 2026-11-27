@@ -1,4 +1,3 @@
-import Foundation
 import SwiftUI
 
 /// App color themes for accent colors

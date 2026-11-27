@@ -701,7 +701,7 @@ struct ChatUnusedCodeCard: View {
                 glyph: didCopy ? .check : .copy
             )
         }
-        .buttonStyle(ChatChipButtonStyle(tint: didCopy ? .daGreen : .daAccent))
+        .buttonStyle(ChatChipButtonStyle())
         .cursor(.pointingHand)
     }
 }
@@ -853,7 +853,7 @@ struct ChatReadmeCard: View {
                 } label: {
                     ChatIconLabel(title: "detail.readme.openFile".localized, glyph: .external)
                 }
-                .buttonStyle(ChatChipButtonStyle(tint: .daAccent))
+                .buttonStyle(ChatChipButtonStyle())
                 .cursor(.pointingHand)
             }
 

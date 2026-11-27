@@ -1,5 +1,3 @@
-import Foundation
-
 enum DateRangeFilter: String, CaseIterable, Identifiable {
     case week = "7 Days"
     case month = "30 Days"

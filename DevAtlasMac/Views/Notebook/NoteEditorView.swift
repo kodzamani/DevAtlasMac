@@ -1,5 +1,4 @@
 import SwiftUI
-import MarkdownUI
 import UniformTypeIdentifiers
 
 struct NoteEditorView: View {

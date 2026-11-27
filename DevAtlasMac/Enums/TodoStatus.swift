@@ -1,5 +1,3 @@
-import Foundation
-
 enum TodoStatus: String, Codable, Hashable {
     case todo = "In-Task"
     case inProgress = "Yapılıyor"

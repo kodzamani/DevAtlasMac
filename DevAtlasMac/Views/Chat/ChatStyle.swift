@@ -73,16 +73,14 @@ struct ChatIconTile: View {
 
 /// Capsule chip used for suggestion and follow-up actions.
 struct ChatChipButtonStyle: ButtonStyle {
-    var tint: Color? = nil
     var isDestructive: Bool = false
 
     func makeBody(configuration: Configuration) -> some View {
-        ChatChipBody(configuration: configuration, tint: tint, isDestructive: isDestructive)
+        ChatChipBody(configuration: configuration, isDestructive: isDestructive)
     }
 
     private struct ChatChipBody: View {
         let configuration: Configuration
-        let tint: Color?
         let isDestructive: Bool
         @State private var isHovered = false
         @Environment(\.isEnabled) private var isEnabled

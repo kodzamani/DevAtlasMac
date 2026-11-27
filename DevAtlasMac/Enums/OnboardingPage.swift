@@ -1,5 +1,3 @@
-import Foundation
-
 /// Onboarding page types
 enum OnboardingPage: Int, CaseIterable {
     case welcome = 0

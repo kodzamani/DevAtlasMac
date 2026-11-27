@@ -1,5 +1,3 @@
-import Foundation
-
 enum TodoPriority: String, Codable, Hashable, CaseIterable {
     case low = "Low"
     case medium = "Medium"

@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Dependency Type
 
 enum DependencyType: String, Codable, CaseIterable {

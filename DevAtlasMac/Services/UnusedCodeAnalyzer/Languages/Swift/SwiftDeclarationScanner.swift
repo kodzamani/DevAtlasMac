@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Swift Declaration Model
 
 struct SwiftDeclaration {
@@ -44,7 +42,6 @@ struct SwiftContainer {
     let inheritance: [String]
     let attributes: Set<String>
     let fileIndex: Int
-    let parentIndex: Int?
     /// Token indices of the opening and closing braces of the body.
     var bodyStart: Int?
     var bodyEnd: Int?
@@ -196,8 +193,7 @@ struct SwiftDeclarationScanner {
                     name: tokens[i + 1].text,
                     inheritance: header.names,
                     attributes: attributes,
-                    fileIndex: fileIndex,
-                    parentIndex: containerIndex
+                    fileIndex: fileIndex
                 ))
                 // A protocol nested in a protocol is not legal Swift, so recording
                 // the type in its parent's scope is always correct here.
@@ -227,8 +223,7 @@ struct SwiftDeclarationScanner {
                     name: name,
                     inheritance: header.names,
                     attributes: attributes,
-                    fileIndex: fileIndex,
-                    parentIndex: containerIndex
+                    fileIndex: fileIndex
                 ))
                 pendingContainer = newContainer
                 resetPrefix()

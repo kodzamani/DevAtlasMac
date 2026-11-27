@@ -1,5 +1,3 @@
-import Foundation
-
 /// Supported languages in the app
 enum AppLanguage: String, CaseIterable, Identifiable, Codable {
     case english = "en"

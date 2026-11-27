@@ -1,5 +1,3 @@
-import Foundation
-
 /// What a regenerable folder holds, used to group and filter the cache list.
 enum CacheKind: String, CaseIterable, Hashable, Sendable {
     case nodeModules

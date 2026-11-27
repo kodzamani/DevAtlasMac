@@ -1,5 +1,3 @@
-import Foundation
-
 enum AppTab: String, CaseIterable {
     case atlas
     case chat

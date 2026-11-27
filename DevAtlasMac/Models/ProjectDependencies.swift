@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Project Dependencies Result
 
 /// Complete result containing all dependencies for a project

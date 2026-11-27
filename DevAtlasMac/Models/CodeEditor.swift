@@ -1,6 +1,3 @@
-import Foundation
-import AppKit
-
 struct CodeEditor: Identifiable {
     let id: String
     let name: String

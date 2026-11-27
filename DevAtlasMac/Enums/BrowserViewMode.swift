@@ -1,5 +1,3 @@
-import Foundation
-
 /// How the project browser lays out its contents, mirroring Finder's view modes.
 enum BrowserViewMode: String, CaseIterable, Identifiable {
     case icons

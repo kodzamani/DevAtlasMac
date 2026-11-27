@@ -1,5 +1,3 @@
-import Foundation
-
 enum ActivityLevel: String, CaseIterable {
     case high = "High Activity"
     case medium = "Medium Activity"

@@ -1,5 +1,3 @@
-import Foundation
-
 // MARK: - Swift Token
 
 struct SwiftToken {

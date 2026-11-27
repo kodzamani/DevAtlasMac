@@ -1,5 +1,3 @@
-import Foundation
-
 /// Shared prompt content for the library and agent starter suggestions.
 struct AIPromptTemplate: Identifiable {
     let id: String
