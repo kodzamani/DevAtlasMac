@@ -959,7 +959,7 @@
 "agents.restart" = "다시 시작";
 "agents.close" = "닫기";
 "agents.none.title" = "에이전트를 찾을 수 없음";
-"agents.none.detail" = "Claude Code, OpenCode, Codex 등 터미널 에이전트를 설치한 뒤 다시 검색하세요.";
+"agents.none.detail" = "Claude Code, OpenCode, Codex, Qwen Code 또는 GitHub Copilot CLI를 설치한 뒤 다시 검색하세요.";
 "agents.detecting" = "에이전트 찾는 중…";
 "agents.installed" = "설치됨";
 "agents.empty.title" = "무엇을 만들까요?";

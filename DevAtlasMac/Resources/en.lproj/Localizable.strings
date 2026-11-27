@@ -968,7 +968,7 @@
 "agents.restart" = "Restart";
 "agents.close" = "Close";
 "agents.none.title" = "No agents found";
-"agents.none.detail" = "Install Claude Code, OpenCode, Codex or another terminal agent, then rescan.";
+"agents.none.detail" = "Install Claude Code, OpenCode, Codex, Qwen Code or GitHub Copilot CLI, then rescan.";
 "agents.detecting" = "Looking for agents…";
 "agents.installed" = "Installed";
 "agents.empty.title" = "What should we build?";

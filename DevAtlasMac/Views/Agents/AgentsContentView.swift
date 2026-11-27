@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Coding agents (Claude Code, OpenCode, Codex…) running in embedded terminals, one tab per session.
+/// Coding agents (Claude Code, OpenCode, Codex, Qwen Code, Copilot) running in embedded terminals, one tab per session.
 struct AgentsContentView: View {
     let viewModel: AppViewModel
     private var manager: AgentSessionsViewModel { viewModel.agentManager }

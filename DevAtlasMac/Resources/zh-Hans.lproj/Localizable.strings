@@ -961,7 +961,7 @@
 "agents.restart" = "重新启动";
 "agents.close" = "关闭";
 "agents.none.title" = "未找到智能体";
-"agents.none.detail" = "请安装 Claude Code、OpenCode、Codex 或其他终端智能体,然后重新扫描。";
+"agents.none.detail" = "请安装 Claude Code、OpenCode、Codex、Qwen Code 或 GitHub Copilot CLI,然后重新扫描。";
 "agents.detecting" = "正在查找智能体…";
 "agents.installed" = "已安装";
 "agents.empty.title" = "今天要做什么？";

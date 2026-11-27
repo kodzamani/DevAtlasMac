@@ -959,7 +959,7 @@
 "agents.restart" = "再起動";
 "agents.close" = "閉じる";
 "agents.none.title" = "エージェントが見つかりません";
-"agents.none.detail" = "Claude Code、OpenCode、Codex などのターミナルエージェントをインストールしてから再スキャンしてください。";
+"agents.none.detail" = "Claude Code、OpenCode、Codex、Qwen Code、GitHub Copilot CLI のいずれかをインストールしてから再スキャンしてください。";
 "agents.detecting" = "エージェントを検索中…";
 "agents.installed" = "インストール済み";
 "agents.empty.title" = "何を作りましょう？";

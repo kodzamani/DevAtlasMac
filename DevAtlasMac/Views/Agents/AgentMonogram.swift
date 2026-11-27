@@ -25,22 +25,12 @@ struct AgentMonogram: View {
             IconSpec(assetName: "agent-claude", style: .tinted(Color(hex: "D97757")), scale: 0.64)
         case "opencode":
             IconSpec(assetName: "agent-opencode", style: .monochrome, scale: 0.58)
-        case "antigravity":
-            IconSpec(assetName: "agent-antigravity", style: .multicolor(tileTint: Color(hex: "4285F4")), scale: 0.62)
         case "codex":
             IconSpec(assetName: "agent-codex", style: .monochrome, scale: 0.62)
-        case "gemini":
-            IconSpec(assetName: "agent-gemini", style: .multicolor(tileTint: Color(hex: "3186FF")), scale: 0.64)
         case "qwen":
             IconSpec(assetName: "agent-qwen", style: .tinted(Color(hex: "615CED")), scale: 0.64)
-        case "cursor":
-            IconSpec(assetName: "agent-cursor", style: .monochrome, scale: 0.62)
         case "copilot":
             IconSpec(assetName: "agent-copilot", style: .monochrome, scale: 0.66)
-        case "amp":
-            IconSpec(assetName: "agent-amp", style: .tinted(Color(hex: "F34E3F")), scale: 0.60)
-        case "aider":
-            IconSpec(assetName: "agent-aider", style: .tinted(Color(hex: "16A34A")), scale: 0.64)
         default:
             nil
         }

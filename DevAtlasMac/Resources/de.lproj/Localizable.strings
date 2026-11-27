@@ -959,7 +959,7 @@
 "agents.restart" = "Neu starten";
 "agents.close" = "Schließen";
 "agents.none.title" = "Keine Agenten gefunden";
-"agents.none.detail" = "Installiere Claude Code, OpenCode, Codex oder einen anderen Terminal-Agenten und suche erneut.";
+"agents.none.detail" = "Installiere Claude Code, OpenCode, Codex, Qwen Code oder GitHub Copilot CLI und suche erneut.";
 "agents.detecting" = "Suche nach Agenten…";
 "agents.installed" = "Installiert";
 "agents.empty.title" = "Was sollen wir bauen?";

@@ -968,7 +968,7 @@
 "agents.restart" = "Yeniden başlat";
 "agents.close" = "Kapat";
 "agents.none.title" = "Ajan bulunamadı";
-"agents.none.detail" = "Claude Code, OpenCode, Codex ya da başka bir terminal ajanı kurup yeniden tarayın.";
+"agents.none.detail" = "Claude Code, OpenCode, Codex, Qwen Code ya da GitHub Copilot CLI kurup yeniden tarayın.";
 "agents.detecting" = "Ajanlar aranıyor…";
 "agents.installed" = "Kurulu";
 "agents.empty.title" = "Bugün ne yapalım?";

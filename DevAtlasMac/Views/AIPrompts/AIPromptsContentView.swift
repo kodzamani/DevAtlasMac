@@ -33,7 +33,9 @@ struct AIPromptsContentView: View {
 
     private func library(visible: [AIPromptEntry]) -> some View {
         ScrollView {
-            LazyVStack(alignment: .leading, spacing: 2) {
+            // A plain stack: the library is a few dozen rows, and building them lazily mid-scroll
+            // (each with a context menu and copy button) made scrolling hitch.
+            VStack(alignment: .leading, spacing: 2) {
                 header
                     .padding(.horizontal, 12)
                     .padding(.bottom, 14)
