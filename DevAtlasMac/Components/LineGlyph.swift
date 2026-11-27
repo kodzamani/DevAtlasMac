@@ -9,7 +9,6 @@ enum LineGlyph {
     case cloud
     case bars
     case notebook
-    case sparkle
     case sliders
     case scan
     case funnel
@@ -82,18 +81,6 @@ enum LineGlyph {
             p.addLine(to: CGPoint(x: 12, y: 6.5))
             p.move(to: CGPoint(x: 9, y: 9.5))
             p.addLine(to: CGPoint(x: 12, y: 9.5))
-
-        case .sparkle:
-            p.move(to: CGPoint(x: 8, y: 4.5))
-            p.addQuadCurve(to: CGPoint(x: 13.5, y: 10), control: CGPoint(x: 8.6, y: 9.4))
-            p.addQuadCurve(to: CGPoint(x: 8, y: 15.5), control: CGPoint(x: 8.6, y: 10.6))
-            p.addQuadCurve(to: CGPoint(x: 2.5, y: 10), control: CGPoint(x: 7.4, y: 10.6))
-            p.addQuadCurve(to: CGPoint(x: 8, y: 4.5), control: CGPoint(x: 7.4, y: 9.4))
-            p.closeSubpath()
-            p.move(to: CGPoint(x: 14, y: 2))
-            p.addLine(to: CGPoint(x: 14, y: 6))
-            p.move(to: CGPoint(x: 12, y: 4))
-            p.addLine(to: CGPoint(x: 16, y: 4))
 
         case .sliders:
             p.move(to: CGPoint(x: 2.5, y: 5.5))

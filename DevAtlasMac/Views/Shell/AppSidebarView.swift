@@ -7,8 +7,18 @@ struct AppSidebarView: View {
 
     var body: some View {
         List {
-            Section("nav.workspace".localized) {
+            Section {
                 tabRow("tab.chat".localized, icon: .chat, tab: .chat)
+                tabRow("tab.agents".localized, icon: .terminal, tab: .agents)
+                row("tab.aiPrompts".localized, destination: .tab(.aiPrompts)) {
+                    Image("sidebar-library")
+                        .renderingMode(.template)
+                        .foregroundStyle(viewModel.selectedTab == .aiPrompts ? Color.daAccent : Color.daTertiaryText)
+                        .accessibilityHidden(true)
+                }
+            }
+
+            Section("nav.workspace".localized) {
                 tabRow("tab.stats".localized, icon: .bars, tab: .stats)
                 tabRow("tab.notebook".localized, icon: .notebook, tab: .notebook)
             }
@@ -22,7 +32,6 @@ struct AppSidebarView: View {
             }
 
             Section("nav.tools".localized) {
-                tabRow("tab.agents".localized, icon: .terminal, tab: .agents)
                 row("tab.docker".localized, destination: .tab(.docker)) {
                     DockerIcon(.whale, size: 18)
                         .foregroundStyle(viewModel.selectedTab == .docker ? Color.daAccent : Color.daTertiaryText)
@@ -32,7 +41,6 @@ struct AppSidebarView: View {
                         .foregroundStyle(viewModel.selectedTab == .ports ? Color.daAccent : Color.daTertiaryText)
                 }
                 tabRow("tab.projectCache".localized, icon: .trash, tab: .projectCache)
-                tabRow("tab.aiPrompts".localized, icon: .sparkle, tab: .aiPrompts)
             }
 
             if !viewModel.topTags.isEmpty {
