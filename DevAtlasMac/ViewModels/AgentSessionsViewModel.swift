@@ -23,6 +23,11 @@ final class AgentSessionsViewModel {
     var preferredAgentID: String? = UserDefaults.standard.string(forKey: "agents.preferredAgent") {
         didSet { UserDefaults.standard.set(preferredAgentID, forKey: "agents.preferredAgent") }
     }
+    /// The folder of the project last chosen or started, preselected in the launcher.
+    /// Stored by path, since project IDs are not stable across scans.
+    var lastProjectPath: String? = UserDefaults.standard.string(forKey: "agents.lastProjectPath") {
+        didSet { UserDefaults.standard.set(lastProjectPath, forKey: "agents.lastProjectPath") }
+    }
 
     @ObservationIgnored private var terminationObserver: NSObjectProtocol?
 
@@ -48,12 +53,14 @@ final class AgentSessionsViewModel {
     func start(_ agent: DetectedAgent, projectName: String, directory: String, prompt: String?) -> AgentSession? {
         guard agent.isInstalled else { return nil }
         preferredAgentID = agent.id
+        lastProjectPath = directory
         return open(AgentSession(launch: .agent(agent), projectName: projectName, directory: directory, prompt: prompt))
     }
 
     @discardableResult
     func startShell(projectName: String, directory: String) -> AgentSession {
-        open(AgentSession(launch: .shell, projectName: projectName, directory: directory, prompt: nil))
+        lastProjectPath = directory
+        return open(AgentSession(launch: .shell, projectName: projectName, directory: directory, prompt: nil))
     }
 
     func restart(_ session: AgentSession) {

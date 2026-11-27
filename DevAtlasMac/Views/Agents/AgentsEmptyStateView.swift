@@ -229,7 +229,8 @@ struct AgentsEmptyStateView: View {
         .onAppear {
             hasAppeared = true
             if selectedProjectID == nil {
-                selectedProjectID = (viewModel.selectedProject ?? viewModel.highlightedProject ?? projects.first)?.id
+                let lastUsed = projects.first { $0.path == manager.lastProjectPath }
+                selectedProjectID = (lastUsed ?? viewModel.selectedProject ?? viewModel.highlightedProject ?? projects.first)?.id
             }
             configureKeyMonitor()
             keyMonitor.install()
@@ -486,6 +487,7 @@ struct AgentsEmptyStateView: View {
 
     private func accept(_ project: ProjectInfo) {
         selectedProjectID = project.id
+        manager.lastProjectPath = project.path
         switch suggestionMode {
         case .mention(let token):
             var updated = prompt
