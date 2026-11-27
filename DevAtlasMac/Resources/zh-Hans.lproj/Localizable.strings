@@ -367,13 +367,17 @@
 
 /* --- AI Prompts --- */
 "aiprompts.title" = "AI提示词库";
-"aiprompts.subtitle" = "%d个分类 · %d个专业提示词";
 "aiprompts.description" = "复制这些详细的提示词并将其粘贴到您的AI助手(ChatGPT、Claude、Gemini等)中，以分析您自己的项目。每个提示词旨在生成专家级的分析输出。";
 "aiprompts.wordCount" = "%d词";
 "aiprompts.copied" = "已复制！";
 "aiprompts.copy" = "复制";
-"aiprompts.collapse" = "收起";
-"aiprompts.expand" = "查看全部";
+"aiprompts.search" = "搜索提示词";
+"aiprompts.all" = "全部";
+"aiprompts.empty" = "没有匹配的提示词";
+"aiprompts.empty.reset" = "清除筛选";
+"aiprompts.preview" = "预览";
+"aiprompts.source" = "源文本";
+"aiprompts.close" = "关闭";
 
 "aiprompts.category.codeQuality" = "代码质量";
 "aiprompts.category.performance" = "性能";

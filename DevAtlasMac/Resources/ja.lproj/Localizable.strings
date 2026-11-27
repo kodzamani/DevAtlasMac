@@ -364,13 +364,17 @@
 
 /* --- AI Prompts --- */
 "aiprompts.title" = "AIプロンプトライブラリ";
-"aiprompts.subtitle" = "%dカテゴリー · %dプロフェッショナルプロンプト";
 "aiprompts.description" = "これらの詳細なプロンプトをコピーしてAIアシスタント（ChatGPT、Claude、Geminiなど）に貼り付け、自分のプロジェクトを分析してください。各プロンプトは専門家レベルの分析結果を生成するように設計されています。";
 "aiprompts.wordCount" = "%d語";
 "aiprompts.copied" = "コピーしました！";
 "aiprompts.copy" = "コピー";
-"aiprompts.collapse" = "折りたたむ";
-"aiprompts.expand" = "すべて見る";
+"aiprompts.search" = "プロンプトを検索";
+"aiprompts.all" = "すべて";
+"aiprompts.empty" = "一致するプロンプトがありません";
+"aiprompts.empty.reset" = "フィルターを解除";
+"aiprompts.preview" = "プレビュー";
+"aiprompts.source" = "ソース";
+"aiprompts.close" = "閉じる";
 
 "aiprompts.category.codeQuality" = "コード品質";
 "aiprompts.category.performance" = "パフォーマンス";

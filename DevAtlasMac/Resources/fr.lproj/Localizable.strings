@@ -364,13 +364,17 @@
 
 /* --- AI Prompts --- */
 "aiprompts.title" = "Bibliothèque de Prompts IA";
-"aiprompts.subtitle" = "%d catégories · %d prompts professionnels";
 "aiprompts.description" = "Copiez ces prompts détaillés et collez-les dans votre assistant IA (ChatGPT, Claude, Gemini, etc.) pour analyser vos propres projets. Chaque prompt est conçu pour générer une analyse de niveau expert.";
 "aiprompts.wordCount" = "%d mots";
 "aiprompts.copied" = "Copié !";
 "aiprompts.copy" = "Copier";
-"aiprompts.collapse" = "Réduire";
-"aiprompts.expand" = "Voir tout";
+"aiprompts.search" = "Rechercher des prompts";
+"aiprompts.all" = "Tous";
+"aiprompts.empty" = "Aucun prompt correspondant";
+"aiprompts.empty.reset" = "Effacer les filtres";
+"aiprompts.preview" = "Aperçu";
+"aiprompts.source" = "Source";
+"aiprompts.close" = "Fermer";
 
 "aiprompts.category.codeQuality" = "Qualité du Code";
 "aiprompts.category.performance" = "Performance";

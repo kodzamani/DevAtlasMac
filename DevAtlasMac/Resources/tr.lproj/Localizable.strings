@@ -394,13 +394,17 @@
 
 /* --- AI Prompts --- */
 "aiprompts.title" = "AI Prompt Kütüphanesi";
-"aiprompts.subtitle" = "%d kategori · %d profesyonel prompt";
 "aiprompts.description" = "Kendi projelerini analiz etmek için bu detaylı promptları kopyala ve AI asistanına (ChatGPT, Claude, Gemini v.b.) yapıştır. Her prompt, uzman seviyesinde analiz çıktısı üretmek için tasarlandı.";
 "aiprompts.wordCount" = "%d kelime";
 "aiprompts.copied" = "Kopyalandı!";
 "aiprompts.copy" = "Kopyala";
-"aiprompts.collapse" = "Daralt";
-"aiprompts.expand" = "Tamamını Gör";
+"aiprompts.search" = "Prompt ara";
+"aiprompts.all" = "Tümü";
+"aiprompts.empty" = "Eşleşen prompt yok";
+"aiprompts.empty.reset" = "Filtreleri temizle";
+"aiprompts.preview" = "Önizleme";
+"aiprompts.source" = "Kaynak";
+"aiprompts.close" = "Kapat";
 
 "aiprompts.category.codeQuality" = "Kod Kalitesi";
 "aiprompts.category.performance" = "Performans";

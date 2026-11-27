@@ -75,7 +75,7 @@ struct ContentView: View {
                     case .notebook:
                         notebookLayout
                     case .aiPrompts:
-                        AIPromptsContentView()
+                        AIPromptsContentView(viewModel: viewModel)
                     case .settings:
                         settingsLayout
                     }
@@ -85,7 +85,7 @@ struct ContentView: View {
                 isEnabled: viewModel.selectedTab != .chat && viewModel.selectedTab != .agents,
                 text: $viewModel.searchText,
                 isPresented: $isSearchPresented,
-                prompt: viewModel.selectedTab == .docker ? "docker.search".localized : viewModel.selectedTab == .ports ? "ports.search".localized : (viewModel.selectedTab == .notebook ? "search.notes".localized : "search.projects".localized)
+                prompt: viewModel.selectedTab == .aiPrompts ? "aiprompts.search".localized : viewModel.selectedTab == .docker ? "docker.search".localized : viewModel.selectedTab == .ports ? "ports.search".localized : (viewModel.selectedTab == .notebook ? "search.notes".localized : "search.projects".localized)
             ))
             .navigationTitle(viewModel.selectedTab == .chat ? "" : viewModel.windowTitle)
             .toolbar {

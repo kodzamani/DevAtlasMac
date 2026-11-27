@@ -364,13 +364,17 @@
 
 /* --- AI Prompts --- */
 "aiprompts.title" = "AI 프롬프트 라이브러리";
-"aiprompts.subtitle" = "%d개 카테고리 · %d개 전문가 프롬프트";
 "aiprompts.description" = "자신의 프로젝트를 분석하기 위해 이 자세한 프롬프트를 복사하여 AI 어시스턴트(ChatGPT, Claude, Gemini 등)에 붙여넣으세요. 각 프롬프트는 전문가 수준의 분석 결과를 생성하도록 설계되었습니다.";
 "aiprompts.wordCount" = "%d단어";
 "aiprompts.copied" = "복사되었습니다!";
 "aiprompts.copy" = "복사";
-"aiprompts.collapse" = "접기";
-"aiprompts.expand" = "모두 보기";
+"aiprompts.search" = "프롬프트 검색";
+"aiprompts.all" = "전체";
+"aiprompts.empty" = "일치하는 프롬프트가 없습니다";
+"aiprompts.empty.reset" = "필터 지우기";
+"aiprompts.preview" = "미리보기";
+"aiprompts.source" = "원문";
+"aiprompts.close" = "닫기";
 
 "aiprompts.category.codeQuality" = "코드 품질";
 "aiprompts.category.performance" = "성능";
